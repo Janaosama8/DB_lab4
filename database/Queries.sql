@@ -1,4 +1,3 @@
-
 USE library;
 
 SELECT
@@ -43,8 +42,6 @@ FROM member m
 LEFT JOIN loan l
     ON m.member_id = l.member_id
 WHERE l.loan_id IS NULL;
-
-
 
 SELECT
     b.book_id,
